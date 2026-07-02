@@ -1,129 +1,46 @@
-<div align="center">
+# Hi there, I'm Lokanath Satapathy! 👋
 
-# Hi 👋, I'm Lokanath Satapathy
+I am an aspiring **Data Scientist** and **Data Analyst** who thrives on transforming messy datasets into clear, logical, and actionable business insights. With a strong foundation in Python, SQL, and data automation, I build end-to-end solutions that bridge technical complexity with clear storytelling.
 
-### Data Scientist | Machine Learning | Python | SQL | Data Analytics
+---
 
-<p>
-Passionate about transforming data into insights and building intelligent solutions through analytical thinking and continuous learning.
+## 🚀 About Me
+- 📊 **Data Analytics:** Deep-diving into data using Pandas, NumPy, and Matplotlib to uncover hidden patterns.
+- ⚙️ **Automation & Logic:** Building efficient workflows, scripting in Python, and automating manual pipelines.
+- 💡 **Business Intelligence:** Crafting interactive, insight-driven dashboards in Microsoft Power BI.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/sql-CC2927?style=for-the-badge&logo=postgresql&logoColor=white) |
+| **Data Science Libraries** | ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) |
+| **BI & Data Visualization** | ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) |
+| **DevOps & Environment** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) |
+
+---
+
+## 📈 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=klsatapathy&show_icons=true&theme=radial&hide_border=true" alt="Lokanath's GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=klsatapathy&layout=compact&theme=radial&hide_border=true" alt="Top Languages" width="48%"/>
 </p>
 
-</div>
+---
+
+## ⚡ Fun Facts & Core Logic
+- 🧩 I love logic puzzles, Rubik's Cubes, and structural problem-solving.
+- 🐍 "If it takes more than 3 steps, it should probably be automated using Python."
+- 💬 Ask me about building clean code documentation or structuring data analysis pipelines!
 
 ---
 
-## 👨‍💻 About Me
+## 🤝 Let's Connect!
 
-I am a Data Science professional in training with a strong foundation in **Python, Statistics, Machine Learning, SQL, and Data Analytics**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lokanath-satapathy/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/klsatapathy)
 
-I enjoy solving real-world problems using data-driven approaches and continuously improving my technical and analytical skills through structured learning and hands-on implementation.
-
-* 🔭 Currently strengthening my expertise in **Machine Learning, Data Analytics, Deep Learning, and Generative AI**
-* 🌱 Building a strong foundation through practical implementation and continuous experimentation
-* 💡 Interested in **Data Science, AI, Analytics, and Intelligent Systems**
-* 🎯 Goal: To build impactful data-driven solutions and grow into an industry-ready Data Scientist
-
----
-
-## 🎓 Education
-
-**Data Science Program**
-PW Skills
-
-**Continuous Learning Focus**
-
-* Machine Learning
-* Deep Learning
-* Data Analytics
-* Generative AI
-* Data Engineering Fundamentals
-
----
-
-## 🛠️ Skills & Technologies
-
-### 💻 Programming
-
-* Python
-* SQL
-* Git & GitHub
-* Flask
-
-### 📊 Data Science
-
-* Exploratory Data Analysis (EDA)
-* Statistics
-* Linear Algebra
-* Machine Learning
-* Data Visualization
-
-### 📚 Libraries
-
-* Pandas
-* NumPy
-* Matplotlib
-* Scikit-learn
-
-### 🤖 AI & Analytics
-
-* Machine Learning Algorithms
-* Deep Learning Fundamentals
-* Generative AI Concepts
-* Analytical Problem Solving
-
----
-
-## 📂 Repository Highlights
-
-### 🚀 Data Science Core Toolkit
-
-A structured repository containing practical implementations and learning resources across:
-
-* Python
-* SQL
-* Statistics
-* Machine Learning
-* Deep Learning
-* Optimization
-* Data Pipelines
-* End-to-End Learning
-
-### 🐍 Python Projects
-
-Collection of Python implementations and programming exercises.
-
-### 📈 EDA Projects
-
-Exploratory Data Analysis projects focused on extracting insights from data.
-
-### 📚 Daily Data Diet
-
-Daily learning notes and insights from the Data Science ecosystem.
-
-### 📝 Assignments
-
-Structured learning exercises and practical implementations.
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=klsatapathy\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=klsatapathy\&layout=compact)
-
----
-
-## 🤝 Connect With Me
-
-* 💼 LinkedIn
-* 💻 GitHub
-* 📧 Professional Email
-
----
-
-<div align="center">
-
-### "Continuous learning, practical implementation, and consistent improvement."
-
-</div>
+_"Passionate about writing clean code and extracting actionable logic from data."_
