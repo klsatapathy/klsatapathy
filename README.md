@@ -1,4 +1,5 @@
-# Hi there, I'm Lokanath Satapathy! 👋
+# Hi there, I'm 
+![Lokanath Satapathy](https://img.shields.io/badge/Lokanath%20Satapathy-%23000.svg?style=for-the-badge)
 
 I am an aspiring **Data Scientist** and **Data Analyst** who thrives on transforming messy datasets into clear, logical, and actionable business insights. With a strong foundation in Python, SQL, and data automation, I build end-to-end solutions that bridge technical complexity with clear storytelling.
 
