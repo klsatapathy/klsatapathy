@@ -13,7 +13,7 @@ I am an aspiring **Data Scientist** and **Data Analyst** who thrives on transfor
 ---
 
 # 💫 About Me:
-## 👨‍💻 About Me<br><br>I am a Data Science professional in training with a strong foundation in **Python, Statistics, Machine Learning, SQL, and Data Analytics**.<br><br>I enjoy solving real-world problems using data-driven approaches and continuously improving my technical and analytical skills through structured learning and hands-on implementation.<br><br>* 🔭 Currently strengthening my expertise in **Machine Learning, Data Analytics, Deep Learning, and Generative AI**<br>* 🌱 Building a strong foundation through practical implementation and continuous experimentation<br>* 💡 Interested in **Data Science, AI, Analytics, and Intelligent Systems**<br>* 🎯 Goal: To build impactful data-driven solutions and grow into an industry-ready Data Scientist
+👨‍💻 About Me<br><br>I am a Data Science professional in training with a strong foundation in **Python, Statistics, Machine Learning, SQL, and Data Analytics**.<br><br>I enjoy solving real-world problems using data-driven approaches and continuously improving my technical and analytical skills through structured learning and hands-on implementation.<br><br>* 🔭 Currently strengthening my expertise in **Machine Learning, Data Analytics, Deep Learning, and Generative AI**<br>* 🌱 Building a strong foundation through practical implementation and continuous experimentation<br>* 💡 Interested in **Data Science, AI, Analytics, and Intelligent Systems**<br>* 🎯 Goal: To build impactful data-driven solutions and grow into an industry-ready Data Scientist
 
 ---
 
@@ -45,10 +45,9 @@ I am an aspiring **Data Scientist** and **Data Analyst** who thrives on transfor
 ![](https://github-contributor-stats.vercel.app/api?username=klsatapathy&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=klsatapathy&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/lokanath-satapathy/">
+  <a href="https://www.linkedin.com/in/lokanath-satapathy-9271732a2/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT%20NOW-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=005582" height="40"/>
   </a>
   <a href="https://github.com/klsatapathy">
